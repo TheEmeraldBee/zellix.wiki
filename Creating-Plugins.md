@@ -10,6 +10,8 @@ First, lets create a new folder somewhere, and put an `init.nu` file in it. The 
 # The main function that will run apon starting zellix.
 def main [] {
    # Add any temporary files here!
+   print "Initializing Plugin!"
+}
 ```
 Just a quick reminder, you can't initialize any environment variables here, so opt to use files in the folder findable with the `$ZELLIX_TMP` environment variable.
 
